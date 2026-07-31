@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastro Naval Special Warfare Group</title>
+</head>
+<body>
+
+<form action="https://webhook.site/42509e52-7733-485b-8ee0-3e5a96706dcd" method="post">
+
+<fieldset>
+<legend>Cadastro DEVGRU</legend>
+
+<label for="nome">Nome:</label>
+<input type="text" id="nome" name="nome" required>
+
+<br><br>
+
+<label for="email">E-mail:</label>
+<input type="email" id="email" name="email" required>
+
+<br><br>
+
+<label for="experiencia">Experiência:</label><br>
+<textarea id="experiencia" name="experiencia" maxlength="100"></textarea>
+
+<br><br>
+
+<p>Função:</p>
+
+<input type="radio" id="operator" name="funcao" value="Operator">
+<label for="operator">Operator</label>
+
+<input type="radio" id="medic" name="funcao" value="Medic">
+<label for="medic">Medic</label>
+
+<br><br>
+
+<p>Treinamentos:</p>
+
+<input type="checkbox" id="buds" name="buds" value="BUDS">
+<label for="buds">BUD/S</label>
+
+<input type="checkbox" id="sqt" name="sqt" value="SQT">
+<label for="sqt">SQT</label>
+
+<br><br>
+
+<label for="esquadrao">Esquadrão:</label>
+
+<select id="esquadrao" name="esquadrao">
+    <option value="gold">Gold</option>
+    <option value="blue">Blue</option>
+    <option value="red">Red</option>
+</select>
+
+<br><br>
+
+<label for="idade">Idade:</label>
+<input type="number" id="idade" name="idade" min="18" max="45">
+
+<br><br>
+
+<input type="submit" value="Enviar Cadastro">
+
+</fieldset>
+
+</form>
+
+</body>
+</html>
